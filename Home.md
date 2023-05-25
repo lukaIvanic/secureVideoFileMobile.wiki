@@ -21,7 +21,7 @@ Secure Video File service is designed to provide users with a secure and innovat
 
 ## About repository
 
-The Github repository "secureVideoFileMobile" is a project developer using Java programming language in Android Studio IDE. Its main functions is connecting to secureVideoFileSpring project by sending requests for retreiving or uploading files to Google Drive service. It is an open-source project, providing developers with an opportunity to explore the code and contribute to the development of the project. The repository also includes documentation on how to set up and deploy the application.
+The Github repository "secureVideoFileMobile" is a project developed using Java programming language in Android Studio IDE. Its main functions is connecting to secureVideoFileSpring project by sending requests for retreiving or uploading files to and from Google Drive service. It is an open-source project, providing developers with an opportunity to explore the code and contribute to the development of the project. The repository also includes documentation on how to set up and deploy the application.
 
 ## All Secure Video File repositories
 
